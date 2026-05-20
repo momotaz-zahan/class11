@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 5px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.sho{
+    color: rgb(192, 98, 98);
+}
+.skill{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+.home{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    gap: 50px;
+}
+
+.reg{
+    background-color: rgb(241, 130, 130);
+    height: 40px;
+    width: 100px;
+    border-radius: 5px;
+}
+
+.start{
+    background-color: rgb(189, 99, 64);
+    color: white;
+    height: 50px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+
+.all{
+    background-color: rgba(41, 161, 165, 0.863);
+}
+
+.trust{
+    display: flex;
+    justify-content: center;
+}
+
+.yes{
+    color: rgb(207, 108, 27);
+}
+
+
+
+
+.figma{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+.hihi{
+    display: flex;
+}
+.risha{
+    display: flex;
+    gap: 300px;
+}
